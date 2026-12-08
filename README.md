@@ -14,6 +14,9 @@ Every push to `main` redeploys the site automatically.
 
 - `index.html`: the whole guide (styles and scripts are inside it).
 - `assets/`: logos, capability icons, architecture photos and the Alcyone webfonts.
+- `downloads/`: the brand templates (Word, Excel, PDF) linked from the Templates section.
+  `Inclined_Powerpoint_Template.pptx` (31.6 MB) is left out because Cloudflare Pages
+  rejects files over 25 MiB; it ships only in the client .zip.
 
 ## Font licensing
 
