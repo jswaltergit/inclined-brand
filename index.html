@@ -48,13 +48,15 @@ p{margin:0 0 12px;max-width:68ch}
 .hero .tag{position:absolute;right:clamp(24px,4vw,56px);bottom:clamp(20px,3.5vw,48px);margin:0;color:#fff;font-weight:400;font-size:clamp(15px,.8rem + .5vw,19px);line-height:1;letter-spacing:.01em;text-align:right;max-width:none}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:rgba(249,248,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:56px;background:linear-gradient(90deg,rgba(249,248,248,0),rgba(249,248,248,.98) 70%);pointer-events:none;opacity:0;transition:opacity .2s}
+nav.more::after{opacity:1}
 nav .row{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:none}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:16px 12px;border-bottom:2px solid transparent}
 nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 /* foundations */
 .found{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin-bottom:40px}
 .found div{background:#fff;padding:24px}
-.found b{display:block;font-size:14px;color:var(--ocean);margin-bottom:8px}
+.found b{display:block;font-size:21px;line-height:1.25;letter-spacing:-.005em;color:var(--navy);margin-bottom:8px}
 .found p{color:var(--ink);font-size:18px;line-height:1.45;margin:0}
 .diff{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px;border-top:2px solid var(--navy);padding-top:22px}
 .diff h3{font-size:18px}
@@ -119,7 +121,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .role{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
 .role .k{font-size:14px;color:#a9bdd2}
 .role .k b{display:block;color:var(--ice);font-weight:400}
-.r1{font-size:clamp(30px,3.6vw,44px);font-weight:700;color:#fff;line-height:1.05;letter-spacing:-.02em}
+.r1{font-size:clamp(30px,3.6vw,44px);font-weight:700;color:#fff;line-height:1.15;letter-spacing:-.02em}
 .r2{font-size:24px;color:#fff;font-weight:700;opacity:.92}
 .r3{font-size:17px;color:#d9e6f2}
 .r4{font-size:15px;color:#fff;letter-spacing:.01em}
@@ -137,7 +139,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .chips.no span{background:#fbf3f2;border-color:#f0d6d4;color:#7d4743;text-decoration:line-through;text-decoration-color:var(--coral)}
 .aud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
 .au{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:22px}
-.au .adj{color:var(--ocean);font-size:15px;margin-bottom:10px}
+.au .adj{color:var(--navy);font-size:15px;margin-bottom:10px}
 .au dl{margin:12px 0 0;font-size:15px}
 .au dt{color:var(--ink);font-weight:700;margin-top:10px}
 .au dd{margin:2px 0 0}
@@ -155,7 +157,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .capc::after{content:"";position:absolute;top:0;right:0;width:24px;height:24px;background:var(--ice);clip-path:polygon(0 0,100% 0,100% 100%);transition:all .4s cubic-bezier(.22,.61,.36,1)}
 .capc:hover{background:var(--off)}.capc:hover::after{width:40px;height:40px;background:var(--teal)}
 .capc img{width:48px;height:48px;object-fit:contain;margin-bottom:18px}
-.capc i{display:block;font-style:normal;color:var(--ocean);margin-bottom:8px}
+.capc i{display:block;font-style:normal;color:var(--navy);margin-bottom:8px}
 .capc p{font-size:15px;margin:0}
 .fb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);margin-top:44px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
 .fb p{color:#d9e6f2}
@@ -199,7 +201,9 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .tp{border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:22px}
 .tp b{color:#fff;display:block;font-size:18px;margin-bottom:2px}
 .tp .f{color:var(--teal);font-size:14px;display:block;margin-bottom:10px}
+.tp .f a{color:var(--teal);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}.tp .f a:hover{color:var(--ice)}
 .tp p{font-size:15px;margin:0}
+footer.band{padding-block:64px}
 footer{background:var(--navy);color:#cfe0ef;border-top:1px solid rgba(255,255,255,.12)}
 footer .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
 footer img{width:150px}
@@ -207,9 +211,9 @@ footer .sign{font-size:clamp(26px,3vw,36px);color:#fff;font-weight:700;letter-sp
 footer .sign span{color:var(--teal)}
 footer p{font-size:15px;margin:0}
 .mark{display:inline-block;font-size:12px;background:var(--coral);color:#fff;border-radius:3px;padding:1px 7px;vertical-align:2px;margin-left:4px;white-space:nowrap}
-@media(max-width:980px){.btns,.imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.diff{grid-template-columns:repeat(3,minmax(0,1fr))}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw .c,.sw .sw .c.big:first-child{grid-column:auto}.sw .c.big:first-child{grid-column:span 2}.caps,.tpls,.aud{grid-template-columns:repeat(2,minmax(0,1fr))}.logos,.donts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.btns,.imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.diff{grid-template-columns:repeat(3,minmax(0,1fr))}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw .c,.sw .c.big{grid-column:auto}.sw .c.big:first-child{grid-column:span 2}.caps,.tpls,.aud{grid-template-columns:repeat(2,minmax(0,1fr))}.logos,.donts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.fb,.ui2{grid-template-columns:1fr}.hero{min-height:560px}.hero::before{background:linear-gradient(180deg,rgba(9,51,96,.82) 0%,rgba(9,51,96,.6) 55%,rgba(9,51,96,.15) 100%)}.hero .t1{height:50%}.hero .t2{height:28%}.hero .txt{gap:20px}.hero h1{margin-top:28px}.found,.ds,.cs,.spec,.vgrid,.imgs,.claims,.rules3{grid-template-columns:1fr}.diff{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:1fr}}
-@media(max-width:600px){.btns,.imgs,.sw,.caps,.tpls,.aud,.logos,.donts,.diff{grid-template-columns:1fr}.sw .c.big:first-child{grid-column:auto}.role{grid-template-columns:1fr;gap:4px}.pair{grid-template-columns:1fr}.pair .no{border-left:0;border-top:1px solid var(--rule)}.tbl{font-size:14px}.tbl thead{display:none}.tbl tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}.tbl td{border:0;padding:4px 14px}}
+@media(max-width:600px){.btns,.imgs,.sw,.caps,.tpls,.aud,.logos,.donts,.diff{grid-template-columns:1fr}.sw .c.big,.sw .c.big:first-child{grid-column:auto}.role{grid-template-columns:1fr;gap:4px}.pair{grid-template-columns:1fr}.pair .no{border-left:0;border-top:1px solid var(--rule)}.tbl{font-size:14px}.tbl thead{display:none}.tbl tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}.tbl td{border:0;padding:4px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -239,18 +243,6 @@ footer p{font-size:15px;margin:0}
     <div><b>Positioning</b><p>Operational intelligence for programs that must perform at scale.</p></div>
   </div>
   <div class="diff" id="diff"></div>
-  <div class="ds">
-    <div>
-      <h3>The message</h3>
-      <p class="quote">See your whole program clearly: catch risks earlier, stretch public resources further, and improve the services millions rely on.</p>
-    </div>
-    <div>
-      <h3>The feeling</h3>
-      <p>Elevated calm. Walking into the brand feels like a modern operations center with daylight in it: navy and teal, clean geometry, quiet confidence. Serious without being stiff, with the steadiness of experts who have been inside the machine and aren't rattled by it. Warm on the inside, measured on the outside.</p>
-      <h3 style="margin-top:22px">What makes it true</h3>
-      <p>Embedded technical teams in analytics, engineering, cloud, and human-centered design, who understand how federal programs actually run across policy, systems, data, and operations, and do the integration work that makes them perform.</p>
-    </div>
-  </div>
 </div></section>
 
 <section class="band" id="logo" data-feedback="logo"><div class="wrap">
@@ -392,6 +384,7 @@ footer p{font-size:15px;margin:0}
 <script>
 {
 const $=id=>document.getElementById(id);
+const nv=document.querySelector("nav"),nr=nv.querySelector(".row"),nf=()=>nv.classList.toggle("more",nr.scrollLeft+nr.clientWidth<nr.scrollWidth-4);nr.addEventListener("scroll",nf,{passive:true});addEventListener("resize",nf);nf();
 const diff=[["Real-World Performance","We measure success by one thing: whether programs work in the real world."],["System-Level Understanding","We see the big picture, connecting policy, systems, data, and operations."],["Deep Institutional Expertise","Decades of embedded experience inside the most complex programs."],["Trusted as Part of the Team","We operate on the inside, supporting critical decisions and long-term success."],["Selective, High-Impact Focus","We choose work intentionally, prioritizing human outcomes."]];
 $("diff").innerHTML=diff.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
 
@@ -420,8 +413,8 @@ const T={b:["Block","t-b"],w:["Warn","t-w"],g:["Guide","t-g"]};
 const rl=[["b","Never invent client names, program results, metrics or contract vehicles. Claims must trace to the approved claims list or the client's published materials."],["b","Use the logo files as supplied: never redraw, recolor, stretch, rotate, crop or add effects."],["b","Alcyone is the only brand typeface. Presentations use the fonts in the PowerPoint template."],["b","The company is \"Inclined\" in brand copy, and the tagline is \"Insight. Elevated.\" with both periods."],["w","Never frame agencies, public servants, clients or their programs as the problem. Systems fragment and visibility erodes; the people are partners."],["w","Never disparage other contractors by name."],["w","No hype language, government-contractor jargon walls or acronym soup."],["w","Keep clear space around the logo and keep it off busy photos and patterns."],["w","Use capability icons as supplied, in Ocean on light backgrounds, at one size across the set."],["g","Lead with outcomes for the people programs serve."],["g","Ground claims in real-world performance and specifics."],["g","Speak as part of the client's team: side by side, on the inside."]];
 $("rl").innerHTML=rl.map(([k,r])=>`<tr><td><span class="tag ${T[k][1]}">${T[k][0]}</span></td><td>${r}</td></tr>`).join("");
 
-const tpls=[["PowerPoint Template","PPTX · PDF","Master deck with every branded slide layout, for client, partner and prospect presentations."],["Proposal Template","DOCX · PDF","Photo cover, contents, section dividers, headings, tables and charts for proposals, reports and white papers."],["Proposal Template, Solid Cover","DOCX · PDF","The same proposal layout with a solid navy cover."],["Letterhead Template","DOCX · PDF","Client letters, cover letters, engagement letters and short memos."],["Excel Report Template","XLSX · PDF","Cover page, key findings, summary metrics and the figures and charts behind them."],["Excel Dashboard Template","XLSX · PDF","A one-page dashboard of KPI tiles, monthly trends and breakdowns."]];
-$("tpls").innerHTML=tpls.map(([n,f,u])=>`<div class="tp"><b>${n}</b><span class="f">${f}</span><p>${u}</p></div>`).join("");
+const tpls=[["PowerPoint Template",[["PPTX","Inclined_Powerpoint_Template.pptx"],["PDF","083126_Inclined_Powerpoint_Template.pdf"]],"Master deck with every branded slide layout, for client, partner and prospect presentations."],["Proposal Template",[["DOCX","Inclined_Proposal_Template.docx"],["PDF","083126_Inclined_Proposal_Template.pdf"]],"Photo cover, contents, section dividers, headings, tables and charts for proposals, reports and white papers."],["Proposal Template, Solid Cover",[["DOCX","Inclined_Proposal_Template_Solid-Cover.docx"],["PDF","083126_Inclined_Proposal_Template_Solid-Cover.pdf"]],"The same proposal layout with a solid navy cover."],["Letterhead Template",[["DOCX","Inclined_Letterhead_Template.docx"],["PDF","083126_Inclined_Letterhead_Template.pdf"]],"Client letters, cover letters, engagement letters and short memos."],["Excel Report Template",[["XLSX","Inclined_Excel_Report_Template.xlsx"],["PDF","083126_Inclined_Excel_Report_Template.pdf"]],"Cover page, key findings, summary metrics and the figures and charts behind them."],["Excel Dashboard Template",[["XLSX","Inclined_Excel_Dashboard_Template.xlsx"],["PDF","083126_Inclined_Excel_Dashboard_Template.pdf"]],"A one-page dashboard of KPI tiles, monthly trends and breakdowns."]];
+$("tpls").innerHTML=tpls.map(([n,f,u])=>`<div class="tp"><b>${n}</b><span class="f">${f.map(([k,n])=>`<a href="downloads/${n}" download>Download ${k}</a>`).join(" · ")}</span><p>${u}</p></div>`).join("");
 }
 </script>
 <script src="https://feedback.forth.agency/widget.js" data-project="inclined-brand" async></script>
