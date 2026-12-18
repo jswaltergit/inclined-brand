@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Inclined Brand Guide</title>
-<meta name="claude:search" content="A digital brand guide for Inclined, an operational intelligence and technology company. It covers brand foundations, logo versions and misuse, the color palette, Alcyone typography with fallback font stacks, voice and tone by audience, photo treatments, capability icons, naming rules, approved claims and templates. Navy and teal pages with the real logo files, like a corporate brand book or style guide.">
+<meta name="claude:search" content="A digital brand guide for Inclined, an operational intelligence and technology company. It covers brand strategy, logo versions and incorrect usage, the color palette, Alcyone typography with replacement fonts, photo treatments, capability icons and templates. Navy and teal pages with the real logo files, like a corporate brand book or style guide.">
 <style>
 /* VOICE  occasion-grade brand book for a serious federal-tech firm: elevated calm, measured, precise
    IDEA   the Inclined brand book itself — a modern operations center with daylight in it
@@ -54,7 +54,7 @@ nav .row{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:
 nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:16px 12px;border-bottom:2px solid transparent}
 nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 /* foundations */
-.found{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin-bottom:40px}
+.found{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin-bottom:40px}
 .found div{background:#fff;padding:24px}
 .found b{display:block;font-size:21px;line-height:1.25;letter-spacing:-.005em;color:var(--navy);margin-bottom:8px}
 .found p{color:var(--ink);font-size:18px;line-height:1.45;margin:0}
@@ -99,7 +99,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .x-recolor img{filter:hue-rotate(140deg) saturate(1.6)}
 .x-effect img{filter:drop-shadow(4px 6px 3px rgba(0,0,0,.45))}
 .x-crop{justify-items:start!important}.x-crop img{width:260px;margin-left:-90px}
-.x-busy{background:url(assets/arch-1.webp) center/cover,var(--grad)}
+.x-busy{background:url(assets/busy-photo.webp) center/cover}
 /* colour */
 .sw{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:16px}.sw .c{grid-column:span 2}
 .c{border-radius:6px;overflow:hidden;background:#fff;border:1px solid var(--rule)}
@@ -127,23 +127,6 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .r3{font-size:17px;color:#d9e6f2}
 .r4{font-size:15px;color:#fff;letter-spacing:.01em}
 .note{margin-top:26px;font-size:14px;color:#a9bdd2;border-left:2px solid var(--coral);padding-left:12px;max-width:80ch}
-/* voice */
-.vgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
-.pairs{display:grid;gap:12px;margin-top:8px}
-.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border:1px solid var(--rule);border-radius:6px;overflow:hidden;background:#fff}
-.pair div{padding:16px 18px;font-size:16px}
-.pair .yes{border-left:4px solid var(--teal);color:var(--ink)}
-.pair .no{background:#fbf3f2;color:#6d4a48;border-left:1px solid var(--rule)}
-.pair small{display:block;font-size:13px;margin-bottom:4px;color:#5b6b7e}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 22px}
-.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:5px 13px;font-size:15px;color:var(--ink)}
-.chips.no span{background:#fbf3f2;border-color:#f0d6d4;color:#7d4743;text-decoration:line-through;text-decoration-color:var(--coral)}
-.aud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
-.au{background:#fff;border:1px solid var(--rule);border-radius:6px;padding:22px}
-.au .adj{color:var(--navy);font-size:15px;margin-bottom:10px}
-.au dl{margin:12px 0 0;font-size:15px}
-.au dt{color:var(--ink);font-weight:700;margin-top:10px}
-.au dd{margin:2px 0 0}
 /* imagery */
 .imgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
 .imgs figcaption{font-size:15px;margin-top:10px}.imgs figcaption b{display:block;color:var(--ink)}
@@ -213,7 +196,7 @@ footer .sign{font-size:clamp(26px,3vw,36px);color:#fff;font-weight:700;letter-sp
 footer .sign span{color:var(--teal)}
 footer p{font-size:15px;margin:0}
 .mark{display:inline-block;font-size:12px;background:var(--coral);color:#fff;border-radius:3px;padding:1px 7px;vertical-align:2px;margin-left:4px;white-space:nowrap}
-@media(max-width:980px){.btns,.imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.diff{grid-template-columns:repeat(3,minmax(0,1fr))}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw .c,.sw .c.big{grid-column:auto}.sw .c.big:first-child{grid-column:span 2}.caps,.tpls,.aud{grid-template-columns:repeat(2,minmax(0,1fr))}.logos,.donts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.btns,.imgs{grid-template-columns:repeat(2,minmax(0,1fr))}.diff{grid-template-columns:repeat(3,minmax(0,1fr))}.found{grid-template-columns:repeat(2,minmax(0,1fr))}.sw{grid-template-columns:repeat(2,minmax(0,1fr))}.sw .c,.sw .c.big{grid-column:auto}.sw .c.big:first-child{grid-column:span 2}.caps,.tpls,.aud{grid-template-columns:repeat(2,minmax(0,1fr))}.logos,.donts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.fb,.ui2{grid-template-columns:1fr}.hero{min-height:560px}.hero::before{background:linear-gradient(180deg,rgba(9,51,96,.82) 0%,rgba(9,51,96,.6) 55%,rgba(9,51,96,.15) 100%)}.hero .t1{height:50%}.hero .t2{height:28%}.hero .txt{gap:20px}.hero h1{margin-top:28px}.found,.ds,.cs,.spec,.vgrid,.imgs,.claims,.rules3{grid-template-columns:1fr}.diff{grid-template-columns:repeat(2,minmax(0,1fr))}footer .wrap{grid-template-columns:1fr}}
 @media(max-width:600px){.btns,.imgs,.sw,.caps,.tpls,.aud,.logos,.donts,.diff{grid-template-columns:1fr}.sw .c.big,.sw .c.big:first-child{grid-column:auto}.role{grid-template-columns:1fr;gap:4px}.pair{grid-template-columns:1fr}.pair .no{border-left:0;border-top:1px solid var(--rule)}.tbl{font-size:14px}.tbl thead{display:none}.tbl tr{display:grid;padding:8px 0;border-bottom:1px solid var(--rule)}.tbl td{border:0;padding:4px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -226,20 +209,20 @@ footer p{font-size:15px;margin:0}
   <i class="tri t1"></i><i class="tri t2"></i>
   <div class="txt">
     <img class="logo" src="assets/logo-white-color.svg" alt="Inclined logo">
-    <h1>Brand Guide</h1>
-    <p>How Inclined looks, sounds and shows up, so every page, deck and post feels like the same calm, expert team.</p>
+    <h1>Brand Guidelines</h1>
   </div>
   <p class="tag">Insight. Elevated.</p>
 </header></div>
 
 <nav aria-label="Sections" data-feedback="navigation"><div class="row">
-  <a href="#foundations">Brand Foundations</a><a href="#logo">Logo</a><a href="#color">Color Palette</a><a href="#type">Typography</a><a href="#voice">Voice &amp; Tone</a><a href="#imagery">Imagery</a><a href="#capabilities">Capability Icons</a><a href="#templates">Templates</a>
+  <a href="#foundations">Brand Strategy</a><a href="#logo">Logo</a><a href="#color">Color Palette</a><a href="#type">Typography</a><a href="#imagery">Imagery</a><a href="#capabilities">Capability Icons</a><a href="#templates">Templates</a>
 </div></nav>
 
 <section class="band white" id="foundations" data-feedback="brand-foundations"><div class="wrap">
-  <h2>Brand Foundations</h2>
-  <p class="lede">Inclined is an operational intelligence and technology company. It ensures complex government programs perform by connecting policy, systems, data, and operations to deliver real-world results.</p>
+  <h2>Brand Strategy</h2>
+  <p class="lede">Inclined ensures complex government programs perform by connecting policy, systems, data, and operations to deliver real world results.</p>
   <div class="found">
+    <div><b>Tagline</b><p>Insight. Elevated.</p></div>
     <div><b>Purpose</b><p>Inclined exists to ensure government programs work in the real world.</p></div>
     <div><b>Promise</b><p>Improve the services millions rely on.</p></div>
     <div><b>Positioning</b><p>Operational intelligence for programs that must perform at scale.</p></div>
@@ -249,33 +232,30 @@ footer p{font-size:15px;margin:0}
 
 <section class="band" id="logo" data-feedback="logo"><div class="wrap">
   <h2>Logo</h2>
-  <p class="lede">The logo pairs the Inclined wordmark with a rising mark drawn in a teal-to-navy gradient. Always place the original files from the brand library; pick the version that keeps contrast on its background.</p>
+  <p class="lede">The Inclined logo communicates dynamism, connection, and advancement. Use original files from the brand library for placement or distribution.</p>
   <div class="logos" id="logos"></div>
   <div class="cs">
     <div>
       <h3>Clear space</h3>
-      <p>Clear space is defined by <b>x</b>, the x-height of the Inclined wordmark (the height of its lowercase letters, such as the n). Keep at least x of empty space on every side of the logo, and keep other type, graphics and edges out of that zone.</p>
-      <p>Because x scales with the logo, the rule holds at any size. On the full logo, x is about 45% of the logo's height. Place the logo on a flat color field, never over a busy photo or pattern.</p>
-      <h3 style="margin-top:22px">Which file to use</h3>
-      <p>On white or Off-White, use the full-color logo. On navy or photography, use the white wordmark with the color mark. On teal, use all-white. Use the standalone mark only where the wordmark won't fit, such as favicons and avatars, and keep black versions for one-color print.</p>
+      <p>Clear space is defined by <b>x</b>, the x-height of the Inclined wordmark (the height of its lowercase letters, such as the n). Keep at least x of clear space on every side of the logo, and other type, graphics and edges out of that area.</p>
+      <p>Because x scales with the logo, the rule holds at any size. On the full logo, x is about 45% of the logo's height.</p>
     </div>
     <div class="space"><div class="zone"><span class="m t">x</span><span class="m b">x</span><span class="m l">x</span><span class="m r">x</span><div class="lw"><img src="assets/logo-color.svg" alt="Inclined logo with a clear-space zone equal to the wordmark x-height on every side"><i class="xl" style="top:37.2%"></i><i class="xl" style="top:82.4%"></i><i class="xb"><span>x</span></i></div></div><p class="key">x = the x-height of the Inclined wordmark</p></div>
   </div>
-  <h3 style="margin-top:48px">Never do this</h3>
+  <h3 style="margin-top:48px">Incorrect logo usage</h3>
   <div class="donts" id="donts"></div>
 </div></section>
 
 <section class="band white" id="color" data-feedback="color-palette"><div class="wrap">
   <h2>Color Palette</h2>
-  <p class="lede">Use only these seven values. Navy carries headlines and dark backgrounds, teal marks the brand's moments, and the light tones give pages their daylight. Keep coral for data highlights and callouts.</p>
   <div class="sw" id="sw"></div>
   <div class="grad" role="img" aria-label="Teal to navy gradient"></div>
-  <p class="sm" style="margin-top:8px">The logomark gradient runs from Inclined Teal to Inclined Navy. Use it for brand moments, not as a background behind text.</p>
+  <p class="sm" style="margin-top:8px">The Inclined gradient transitions from Inclined Teal to Inclined Navy.</p>
 </div></section>
 
 <section class="band dark" id="type" data-feedback="typography"><div class="wrap">
   <h2>Typography</h2>
-  <p class="lede" style="color:#cfe0ef">Alcyone, by Atipo Foundry, is the only brand typeface. Its open geometric shapes carry the brand's quiet confidence from headlines to labels. No substitutions in branded materials.</p>
+  <p class="lede" style="color:#cfe0ef">The Inclined brand typeface is <a href="https://www.atipofoundry.com/fonts/alcyone" target="_blank" rel="noopener" style="color:var(--ice);text-underline-offset:3px">Alcyone by Atipo Foundry</a>.</p>
   <div class="spec">
     <div>
       <div class="aa">A<span>a</span></div>
@@ -288,12 +268,12 @@ footer p{font-size:15px;margin:0}
       <div class="role"><div class="k">UI and labels<b>Medium</b></div><div class="r4">Advanced Analytics · Cloud Migration · Health IT</div></div>
     </div>
   </div>
-  <p class="note">The family has 16 styles from Thin to Black. This page renders with the two web-licensed weights in the library (Regular and Bold), so the Semibold and Medium samples here are shown in Bold and Regular. The full desktop family carries a desktop license; check its terms before embedding other weights on the web.</p>
+  <p class="note">The Alcyone font family has 16 styles ranging from Thin to Black. This page renders with the two web-licensed weights (Regular and Bold), so the Semibold and Medium examples are rendering as Bold and Regular. The complete font family has a governing license, please review terms before using additional variations of the font.</p>
   <div class="fb">
     <div>
-      <h3>Presentations and fallback fonts</h3>
-      <p>The Inclined PowerPoint template uses system fonts instead of Alcyone, so it displays correctly wherever Microsoft 365 is installed. Headings are in <b>Aptos Display</b> and body text is in <b>Aptos</b>. Keep these fonts when you work in the template.</p>
-      <p>When Alcyone isn't available, use a fallback stack. The website uses its own stack, built from Avenir Next. For email, documents and other tools, use the Aptos stacks so text matches the deck.</p>
+      <h3>Presentations and replacement fonts</h3>
+      <p>The Inclined PowerPoint template uses system fonts instead of Alcyone, so it will display correctly for users who do not have the brand font installed. Headings are <b>Aptos Display</b> and body text is <b>Aptos</b>.</p>
+      <p>When Alcyone is not available, use Aptos.</p>
     </div>
     <div class="stk">
       <div class="st"><div class="sh"><b>Website</b><button class="copy" data-c="w">Copy</button></div><code id="fs-w">font-family: "Alcyone", "Avenir Next", "Segoe UI", "Helvetica Neue", Arial, sans-serif;</code><div class="smp" style="font-family:'Avenir Next','Segoe UI','Helvetica Neue',Arial,sans-serif;font-weight:700">Insight. Elevated.</div></div>
@@ -302,27 +282,6 @@ footer p{font-size:15px;margin:0}
       <p class="sm" style="margin:0">The samples show the fallback fonts your device has, with Alcyone skipped.</p>
     </div>
   </div>
-</div></section>
-
-<section class="band" id="voice" data-feedback="voice-and-tone"><div class="wrap">
-  <h2>Voice &amp; Tone</h2>
-  <p class="lede">Inclined speaks like a trusted expert on the inside of the team: plain-spoken about complex systems, specific about results, warm without being casual. Sentences flow and connect. No hype, and no jargon for its own sake.</p>
-  <div class="vgrid">
-    <div>
-      <h3>Phrases that sound like us</h3>
-      <div class="chips"><span>connecting policy, systems, data, and operations</span><span>see your whole program clearly</span><span>improve the services millions rely on</span><span>side by side</span><span>on the inside</span><span>expert in the loop</span><span>small but mighty</span></div>
-      <h3>Words we don't use</h3>
-      <div class="chips no"><span>synergy</span><span>leverage</span><span>disruptive</span><span>game-changing</span><span>revolutionary</span><span>cutting-edge</span></div>
-      <h3>Signature move</h3>
-      <p>Open with the hard truth, then the capability: "The hardest part isn't designing programs. It's making them work." Name the uncomfortable reality, then show what Inclined does about it, then prove it with a real program and real numbers.</p>
-    </div>
-    <div>
-      <h3>Say it like this</h3>
-      <div class="pairs" id="pairs"></div>
-      <p class="sm" style="margin-top:10px">The first pair comes from the brand's own notes; the others were written for this guide from its voice rules.</p>
-    </div>
-  </div>
-  <div class="aud" id="aud"></div>
 </div></section>
 
 <section class="band white" id="imagery" data-feedback="imagery"><div class="wrap">
@@ -334,20 +293,20 @@ footer p{font-size:15px;margin:0}
   </div>
   <div class="scroll" style="margin-top:28px"><pre class="cd">background: linear-gradient(180deg, #34C1BB 0%, #A9EEFF 100%);</pre></div>
   <div class="rules3">
-    <div><h3>Always on a color field</h3><p>Place each photo exactly as supplied over the Teal-to-Ice gradient or a solid Ocean field. Never re-process, recolor or filter the photo itself.</p></div>
-    <div><h3>Shapes, not filters</h3><p>Finish photos with the brand's 45-degree top-left cut and Ocean, Teal or Coral corner triangles. For text over a photo, add a navy wash: linear-gradient(90deg, rgba(9,51,96,.55), rgba(9,51,96,0) 70%).</p></div>
+    <div><h3>Always on a color field</h3><p>Place images over the Teal-to-Ice gradient or a solid Ocean field. Never re-process, recolor or filter the images.</p></div>
+    <div><h3>Shapes, not filters</h3><p>Images should be cropped with the brand's 45-degree top-left corner cut. For text on image, add a navy linear gradient (90deg, rgba (9,51,96,.55), rgba (9,51,96,0) 70%).</p></div>
   </div>
 </div></section>
 
 <section class="band" id="capabilities" data-feedback="capability-icons"><div class="wrap">
   <h2>Capability Icons</h2>
-  <p class="lede">Capability icons are Ocean outlines on white or light backgrounds, always paired with the capability name and shown at one size across the set (48px on the web). Use them as supplied, with no fills, shadows or effects. On the website they sit in white cards with an Ice corner that turns Teal on hover.</p>
+  <p class="lede">Capability icons should be placed on white or light backgrounds without fills, shadows, or effects.</p>
   <div class="caps" id="caps"></div>
 </div></section>
 
 <section class="band dark" id="templates" data-feedback="templates"><div class="wrap">
   <h2>Templates</h2>
-  <p class="lede" style="color:#cfe0ef">Build on the templates as supplied: keep their fonts, colors and page designs, put content in their slots, and leave out pages a short document doesn't need.</p>
+  <p class="lede" style="color:#cfe0ef">Use the following templates to create presentations. Do not alter the fonts, colors, or page designs.</p>
   <div class="tpls" id="tpls"></div>
 </div></section>
 
@@ -361,34 +320,28 @@ footer p{font-size:15px;margin:0}
 {
 const $=id=>document.getElementById(id);
 const nv=document.querySelector("nav"),nr=nv.querySelector(".row"),nf=()=>nv.classList.toggle("more",nr.scrollLeft+nr.clientWidth<nr.scrollWidth-4);nr.addEventListener("scroll",nf,{passive:true});addEventListener("resize",nf);nf();
-const diff=[["Real-World Performance","We measure success by one thing: whether programs work in the real world."],["System-Level Understanding","We see the big picture, connecting policy, systems, data, and operations."],["Deep Institutional Expertise","Decades of embedded experience inside the most complex programs."],["Trusted as Part of the Team","We operate on the inside, supporting critical decisions and long-term success."],["Selective, High-Impact Focus","We choose work intentionally, prioritizing human outcomes."]];
+const diff=[["Real-World Performance","We measure success by one thing, whether programs work in the real world."],["System-Level Understanding","We see the big picture, connecting policy, systems, data, and operations."],["Deep Institutional Expertise","Decades of embedded experience inside the most complex programs."],["Trusted as Part of the Team","We operate on the inside, supporting critical decisions and long-term success."],["Selective, High-Impact Focus","We choose work intentionally, prioritizing human outcomes."]];
 $("diff").innerHTML=diff.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
 
-const logos=[["logo-color.svg","on-white","Logo, full color","Primary. Use on white or light backgrounds."],["logo-white-color.svg","on-navy","Logo, white and color","White wordmark with color mark, for navy or photographic backgrounds."],["logo-white.svg","on-teal","Logo, all white","For teal and dark backgrounds where the color mark loses contrast."],["logomark-color.svg","on-off mk","Logomark, color","For favicons, avatars and small placements where the wordmark won't fit."],["logomark-white.svg","on-navy mk","Logomark, white","Standalone mark for dark backgrounds, such as branded apparel."],["logo-black.svg","on-white","Logo, black","One-color print only. Black logomark files are below too."]];
+const logos=[["logo-color.svg","on-white","Logo, full color","Primary. Use on white or light backgrounds."],["logo-white-color.svg","on-navy","Logo, white and color","White wordmark with color mark, for navy or photographic backgrounds."],["logo-white.svg","on-teal","Logo, all white","For teal and solid backgrounds with lower contrast."],["logomark-color.svg","on-off mk","Logomark, color","For favicons, avatars, and placements where the wordmark won't fit."],["logomark-white.svg","on-navy mk","Logomark, white","Standalone mark for dark backgrounds."],["logo-black.svg","on-white","Logo, black","One-color print only, includes links to black logomark files."]];
 const LF={"logo-color.svg":[["","Inclined-Logo_Logo"]],"logo-white-color.svg":[["","Inclined-Logo_White+Color"]],"logo-white.svg":[["","Inclined-Logo_White"]],"logomark-color.svg":[["","Inclined-Logomark"]],"logomark-white.svg":[["","Inclined-Logomark_White"]],"logo-black.svg":[["Logo","Inclined-Logo_Black"],["Logomark","Inclined-Logomark_Black"]]};
 const dl=(lab,b)=>`<div class="dl">${lab?`<span>${lab}:</span>`:""}${["SVG","PNG","EPS"].map(x=>`<a href="downloads/logos/${encodeURIComponent(b)}.${x.toLowerCase()}" download>${x}</a>`).join("")}</div>`;
 $("logos").innerHTML=logos.map(([f,c,n,u])=>`<div class="lg"><div class="pad ${c}"><img src="assets/${f}" alt="${n}"></div><div class="cap"><b>${n}</b>${u}${LF[f].map(([l,b])=>dl(l,b)).join("")}</div></div>`).join("");
 
-const donts=[["x-stretch","Don't stretch or squash it"],["x-rotate","Don't rotate it"],["x-recolor","Don't recolor it"],["x-effect","Don't add shadows or effects"],["x-crop","Don't crop it"],["x-busy","Don't place it on a busy photo"]];
+const donts=[["x-stretch","Do not stretch or squash"],["x-rotate","Do not rotate"],["x-recolor","Do not change colors"],["x-effect","Do not add shadows or effects"],["x-crop","Do not crop"],["x-busy","Do not place on busy or low contrast images"]];
 $("donts").innerHTML=donts.map(([c,t])=>`<div class="dn"><div class="pad ${c}"><img src="assets/${"logo-color.svg"}" alt=""></div><div class="cap">${t}</div></div>`).join("");
 
-const cols=[["Inclined Navy","#093360","Primary","The anchor color: text, headlines, the logo wordmark, navy bands and the footer. Body text is navy at 82%.",1],["Inclined Teal","#34C1BB","Accent","The signature accent: the logomark gradient, link underlines, focus outlines, small triangles and rules.",1],["Ocean Blue","#259BBB","Accent","Large section headlines, icons, button arrows, interior hero fields and photo backgrounds."],["Ice","#A9EEFF","Background","Photo gradients, photo bands and card corner triangles."],["Coral","#DD7E79","Accent","Accent only: stat numbers, a highlighted headline phrase, corner triangles and diagonal bands."],["Gray","#EAEAEA","Background","Neutral panels and portrait backgrounds."],["Off-White","#F9F8F8","Background","The default page background, alternating with white and navy bands."]];
+const cols=[["Inclined Navy","#093360","Primary","Text, headlines, logo wordmark, and navy color fields. Body text is navy at 82%.",1],["Inclined Teal","#34C1BB","Primary","Logomark gradient, link underlines, outlines, and rules.",1],["Ocean Blue","#259BBB","Accent","Large section headlines, icons, button arrows, interior hero fields, and photo backgrounds."],["Ice","#A9EEFF","Background","Photo gradients, photo bands, and card corner triangles."],["Coral","#DD7E79","Accent","Stats, highlighted headlines, accent graphics."],["Gray","#EAEAEA","Background","Neutral panels and backgrounds."],["Off-White","#F9F8F8","Background","Default page background, alternate with white and navy bands."]];
 const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)).join(", ");
 $("sw").innerHTML=cols.map(([n,h,r,u,b])=>`<div class="c${b?" big":""}"><div class="chip" style="background:${h}"><span>${r}</span></div><div class="info"><b>${n}</b><div class="codes">${h} <button class="copy" data-h="${h}">Copy</button><br>RGB ${rgb(h)}</div><p>${u}</p></div></div>`).join("");
 $("sw").addEventListener("click",e=>{const b=e.target.closest(".copy");if(!b)return;const h=b.dataset.h;Promise.resolve().then(()=>navigator.clipboard.writeText(h)).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1400)}).catch(()=>{b.textContent=h})});
 
 document.querySelector(".stk").addEventListener("click",e=>{const b=e.target.closest(".copy");if(!b)return;const t=$("fs-"+b.dataset.c).textContent;Promise.resolve().then(()=>navigator.clipboard.writeText(t)).then(()=>{b.textContent="Copied";setTimeout(()=>b.textContent="Copy",1400)}).catch(()=>{b.textContent="Select to copy"})});
-const pairs=[["We migrated a complex process involving multiple modeling workloads.","We leverage synergistic cloud solutions."],["Systems drift from intent and visibility erodes. We work side by side with your team to restore it.","Your agency's broken processes are holding the mission back."],["We measure ourselves by results and nothing else.","Our game-changing, cutting-edge platform revolutionizes government."]];
-$("pairs").innerHTML=pairs.map(([y,n])=>`<div class="pair"><div class="yes"><small>Say</small>${y}</div><div class="no"><small>Not</small>${n}</div></div>`).join("");
-
-const aud=[["Federal Program Leaders","Measured, expert, outcome-led","Agency executives and program directors accountable for outcomes at scale.","Lead with outcomes and stewardship. Concrete over conceptual, never hype.","Program performance, earlier risk visibility, effective use of public resources, defensible decisions."],["Program Operations and Technical Teams","Practical, collaborative, plain-spoken","The analysts, engineers and operators inside the systems Inclined works beside.","Peer to peer, specific and generous with knowledge. \"Side by side\" is literal.","Partners who share context, tools that actually work, respect for institutional expertise."],["Teaming and Contract Partners","Credible, specific, reliable","Prime contractors and partners evaluating Inclined for teaming.","Evidence-forward: real programs, real results, exact capabilities.","Delivery track record, niche technical depth, woman-owned small business credentials."]];
-$("aud").innerHTML=aud.map(([h,a,w,t,c])=>`<div class="au"><h3>${h}</h3><div class="adj">${a}</div><p style="font-size:15px">${w}</p><dl><dt>How to speak</dt><dd>${t}</dd><dt>What they care about</dt><dd>${c}</dd></dl></div>`).join("");
-
 const caps=[["icon-analytics.svg","Advanced Analytics","Generating insights that inform better decisions.","AI/ML, data engineering and science, predictive modeling, anomaly detection and root-cause analysis."],["icon-digital.svg","Digital Transformation","Reimagining program and service delivery for a digital world.","User research, design thinking, process redesign, automation, UX design and software development."],["icon-cloud.svg","Cloud Migration","Modernizing infrastructure and optimizing workflow.","Strategy, workload analysis, migration, testing, DevSecOps and cost optimization."],["icon-health.svg","Health IT","Future-proofing healthcare policy and operations.","Decades supporting public-sector healthcare delivery, including major CMS systems."],["icon-ivv.svg","Independent Validation & Verification","Ensuring the complex is correct.","Rigorous, independent assessment so agencies can trust what they deploy."],["icon-hcd.svg","Human-Centered Design","Informing development with context that improves outcomes.","Grounding technical decisions in the real context of the people programs serve."]];
 const IF={"icon-analytics.svg":"Inclined-Data-Analytics-Icon","icon-digital.svg":"Inclined-Digital-Transformation-Icon","icon-cloud.svg":"Inclined-Cloud-Migration-Icon","icon-health.svg":"Inclined-Health-IT-Icon","icon-ivv.svg":"Inclined-Validation-and-Verification-Icon","icon-hcd.svg":"Inclined-Human-Centered-Design-Icon"};
 $("caps").innerHTML=caps.map(([f,n,t,p])=>`<div class="capc"><img src="assets/${f}" alt=""><h3>${n}</h3><i>${t}</i><p>${p}</p><div class="dl"><a href="downloads/icons/${IF[f]}.svg" download>Download SVG</a></div></div>`).join("");
 
-const tpls=[["PowerPoint Template",[["PPTX","Inclined_Powerpoint_Template.pptx"],["PDF","083126_Inclined_Powerpoint_Template.pdf"]],"Master deck with every branded slide layout, for client, partner and prospect presentations."],["Proposal Template",[["DOCX","Inclined_Proposal_Template.docx"],["PDF","083126_Inclined_Proposal_Template.pdf"]],"Photo cover, contents, section dividers, headings, tables and charts for proposals, reports and white papers."],["Proposal Template, Solid Cover",[["DOCX","Inclined_Proposal_Template_Solid-Cover.docx"],["PDF","083126_Inclined_Proposal_Template_Solid-Cover.pdf"]],"The same proposal layout with a solid navy cover."],["Letterhead Template",[["DOCX","Inclined_Letterhead_Template.docx"],["PDF","083126_Inclined_Letterhead_Template.pdf"]],"Client letters, cover letters, engagement letters and short memos."],["Excel Report Template",[["XLSX","Inclined_Excel_Report_Template.xlsx"],["PDF","083126_Inclined_Excel_Report_Template.pdf"]],"Cover page, key findings, summary metrics and the figures and charts behind them."],["Excel Dashboard Template",[["XLSX","Inclined_Excel_Dashboard_Template.xlsx"],["PDF","083126_Inclined_Excel_Dashboard_Template.pdf"]],"A one-page dashboard of KPI tiles, monthly trends and breakdowns."]];
+const tpls=[["PowerPoint Template",[["PPTX","Inclined_Powerpoint_Template.pptx"],["PDF","083126_Inclined_Powerpoint_Template.pdf"]],"Master PPT with all branded slide layouts, for client, partner, and prospect presentations."],["Proposal Template",[["DOCX","Inclined_Proposal_Template.docx"],["PDF","083126_Inclined_Proposal_Template.pdf"]],"Photo cover, contents, section dividers, headings, tables, and charts for proposals, reports, and white papers."],["Proposal Template, Solid Cover",[["DOCX","Inclined_Proposal_Template_Solid-Cover.docx"],["PDF","083126_Inclined_Proposal_Template_Solid-Cover.pdf"]],"Proposal template with a solid navy cover."],["Letterhead Template",[["DOCX","Inclined_Letterhead_Template.docx"],["PDF","083126_Inclined_Letterhead_Template.pdf"]],"Letters and memos."],["Excel Report Template",[["XLSX","Inclined_Excel_Report_Template.xlsx"],["PDF","083126_Inclined_Excel_Report_Template.pdf"]],"Cover page, key findings, summary metrics, figures, and charts."],["Excel Dashboard Template",[["XLSX","Inclined_Excel_Dashboard_Template.xlsx"],["PDF","083126_Inclined_Excel_Dashboard_Template.pdf"]],"Dashboard with KPI tiles, monthly trends, and breakdowns."]];
 $("tpls").innerHTML=tpls.map(([n,f,u])=>`<div class="tp"><b>${n}</b><span class="f">${f.map(([k,n])=>`<a href="downloads/${n}" download>Download ${k}</a>`).join(" · ")}</span><p>${u}</p></div>`).join("");
 }
 </script>
