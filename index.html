@@ -190,9 +190,10 @@ nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
 .tp p{font-size:15px;margin:0}
 footer.band{padding-block:64px}
 footer{background:var(--navy);color:#cfe0ef;border-top:1px solid rgba(255,255,255,.12)}
-footer .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:32px;align-items:center}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
+footer .fl{display:grid;gap:20px;justify-items:start}
 footer img{width:150px}
-footer .sign{font-size:clamp(26px,3vw,36px);color:#fff;font-weight:700;letter-spacing:-.02em}
+footer .sign{font-size:clamp(20px,2vw,26px);line-height:1.15;color:#fff;font-weight:700;letter-spacing:-.02em}
 footer .sign span{color:var(--teal)}
 footer p{font-size:15px;margin:0}
 .mark{display:inline-block;font-size:12px;background:var(--coral);color:#fff;border-radius:3px;padding:1px 7px;vertical-align:2px;margin-left:4px;white-space:nowrap}
@@ -310,9 +311,9 @@ footer p{font-size:15px;margin:0}
 </div></section>
 
 <footer class="band" data-feedback="footer"><div class="wrap">
-  <img src="assets/logo-white-color.svg" alt="Inclined logo">
-  <p>Inclined · 4501 N. Fairfax Drive, Suite 700, Arlington, VA 22203<br>hello@inclinedanalytics.com · 703-243-2992 · <a href="https://inclinedanalytics.com" style="color:var(--ice)">inclinedanalytics.com</a></p>
-  <div class="sign">Insight. <span>Elevated.</span></div>
+  <div class="fl"><img src="assets/logo-white-color.svg" alt="Inclined logo">
+  <p>Inclined · 4501 N. Fairfax Drive, Suite 700, Arlington, VA 22203<br>hello@inclinedanalytics.com · 703-243-2992 · <a href="https://inclinedanalytics.com" style="color:var(--ice)">inclinedanalytics.com</a></p></div>
+  <div class="sign">Insight.<br><span>Elevated.</span></div>
 </div></footer>
 
 <script>
