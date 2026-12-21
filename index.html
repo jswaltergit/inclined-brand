@@ -205,7 +205,7 @@ footer p{font-size:15px;margin:0}
 </head>
 <body>
 
-<div class="hwrap" data-feedback="hero"><header class="hero">
+<div class="hwrap"><header class="hero">
   <img class="bgp" src="assets/arch-1.webp" alt="">
   <i class="tri t1"></i><i class="tri t2"></i>
   <div class="txt">
@@ -215,11 +215,11 @@ footer p{font-size:15px;margin:0}
   <p class="tag">Insight. Elevated.</p>
 </header></div>
 
-<nav aria-label="Sections" data-feedback="navigation"><div class="row">
+<nav aria-label="Sections"><div class="row">
   <a href="#foundations">Brand Strategy</a><a href="#logo">Logo</a><a href="#color">Color Palette</a><a href="#type">Typography</a><a href="#imagery">Imagery</a><a href="#capabilities">Capability Icons</a><a href="#templates">Templates</a>
 </div></nav>
 
-<section class="band white" id="foundations" data-feedback="brand-foundations"><div class="wrap">
+<section class="band white" id="foundations"><div class="wrap">
   <h2>Brand Strategy</h2>
   <p class="lede">Inclined ensures complex government programs perform by connecting policy, systems, data, and operations to deliver real world results.</p>
   <div class="found">
@@ -231,7 +231,7 @@ footer p{font-size:15px;margin:0}
   <div class="diff" id="diff"></div>
 </div></section>
 
-<section class="band" id="logo" data-feedback="logo"><div class="wrap">
+<section class="band" id="logo"><div class="wrap">
   <h2>Logo</h2>
   <p class="lede">The Inclined logo communicates dynamism, connection, and advancement. Use original files from the brand library for placement or distribution.</p>
   <div class="logos" id="logos"></div>
@@ -247,14 +247,14 @@ footer p{font-size:15px;margin:0}
   <div class="donts" id="donts"></div>
 </div></section>
 
-<section class="band white" id="color" data-feedback="color-palette"><div class="wrap">
+<section class="band white" id="color"><div class="wrap">
   <h2>Color Palette</h2>
   <div class="sw" id="sw"></div>
   <div class="grad" role="img" aria-label="Teal to navy gradient"></div>
   <p class="sm" style="margin-top:8px">The Inclined gradient transitions from Inclined Teal to Inclined Navy.</p>
 </div></section>
 
-<section class="band dark" id="type" data-feedback="typography"><div class="wrap">
+<section class="band dark" id="type"><div class="wrap">
   <h2>Typography</h2>
   <p class="lede" style="color:#cfe0ef">The Inclined brand typeface is <a href="https://www.atipofoundry.com/fonts/alcyone" target="_blank" rel="noopener" style="color:var(--ice);text-underline-offset:3px">Alcyone by Atipo Foundry</a>.</p>
   <div class="spec">
@@ -284,7 +284,7 @@ footer p{font-size:15px;margin:0}
   </div>
 </div></section>
 
-<section class="band white" id="imagery" data-feedback="imagery"><div class="wrap">
+<section class="band white" id="imagery"><div class="wrap">
   <h2>Imagery</h2>
   <p class="lede">Inclined brand photography uses architecture or other abstract imagery with prominent upward angles and a sense of elevation.</p>
   <div class="imgs">
@@ -298,19 +298,19 @@ footer p{font-size:15px;margin:0}
   </div>
 </div></section>
 
-<section class="band" id="capabilities" data-feedback="capability-icons"><div class="wrap">
+<section class="band" id="capabilities"><div class="wrap">
   <h2>Capability Icons</h2>
   <p class="lede">Capability icons should be placed on white or light backgrounds without fills, shadows, or effects.</p>
   <div class="caps" id="caps"></div>
 </div></section>
 
-<section class="band dark" id="templates" data-feedback="templates"><div class="wrap">
+<section class="band dark" id="templates"><div class="wrap">
   <h2>Templates</h2>
   <p class="lede" style="color:#cfe0ef">Use the following templates to create presentations. Do not alter the fonts, colors, or page designs.</p>
   <div class="tpls" id="tpls"></div>
 </div></section>
 
-<footer class="band" data-feedback="footer"><div class="wrap">
+<footer class="band"><div class="wrap">
   <div class="fl"><img src="assets/logo-white-color.svg" alt="Inclined logo">
   <p>Inclined · 4501 N. Fairfax Drive, Suite 700, Arlington, VA 22203<br>hello@inclinedanalytics.com · 703-243-2992 · <a href="https://inclinedanalytics.com" style="color:var(--ice)">inclinedanalytics.com</a></p></div>
   <div class="sign">Insight.<br><span>Elevated.</span></div>
@@ -345,6 +345,5 @@ const tpls=[["PowerPoint Template",[["PPTX","Inclined_Powerpoint_Template.pptx"]
 $("tpls").innerHTML=tpls.map(([n,f,u])=>`<div class="tp"><b>${n}</b><span class="f">${f.map(([k,n])=>`<a href="downloads/${n}" download>Download ${k}</a>`).join(" · ")}</span><p>${u}</p></div>`).join("");
 }
 </script>
-<script src="https://feedback.forth.agency/widget.js" data-project="inclined-brand" async></script>
 </body>
 </html>
