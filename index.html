@@ -50,9 +50,16 @@ p{margin:0 0 12px;max-width:68ch}
 nav{position:sticky;top:0;z-index:5;background:rgba(249,248,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
 nav::after{content:"";position:absolute;top:0;right:0;bottom:1px;width:56px;background:linear-gradient(90deg,rgba(249,248,248,0),rgba(249,248,248,.98) 70%);pointer-events:none;opacity:0;transition:opacity .2s}
 nav.more::after{opacity:1}
-nav .row{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;scrollbar-width:none}
-nav a{flex:none;color:var(--ink);text-decoration:none;font-size:15px;padding:16px 12px;border-bottom:2px solid transparent}
-nav a:hover,nav a:focus-visible{border-color:var(--teal);outline:none}
+nav .row{display:flex;overflow-x:auto;padding:0 max(5vw,16px,calc((100% - 1200px)/2));scrollbar-width:none}
+nav a{--px:20px;position:relative;flex:none;color:rgba(9,51,96,.78);text-decoration:none;font-size:15px;padding:16px var(--px) 18px;transition:color .2s}
+nav a:first-child{padding-left:0}
+nav a+a::before{content:"";position:absolute;left:0;top:50%;height:18px;margin-top:-9px;width:1px;background:rgba(9,51,96,.2)}
+nav a::after{content:"";position:absolute;left:var(--px);right:var(--px);bottom:0;height:3px;background:var(--teal);opacity:0;transition:opacity .2s}
+nav a:first-child::after{left:0}
+nav a[aria-current]{color:var(--ink)}
+nav a:hover,nav a:focus-visible{color:var(--ink);outline:none}
+@media(hover:hover){nav a:hover:not([aria-current])::after{opacity:.45}}
+nav a[aria-current]::after,nav a:focus-visible::after{opacity:1}
 /* foundations */
 .found{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;background:var(--rule);border:1px solid var(--rule);margin-bottom:40px}
 .found div{background:#fff;padding:24px}
@@ -320,6 +327,19 @@ footer p{font-size:15px;margin:0}
 {
 const $=id=>document.getElementById(id);
 const nv=document.querySelector("nav"),nr=nv.querySelector(".row"),nf=()=>nv.classList.toggle("more",nr.scrollLeft+nr.clientWidth<nr.scrollWidth-4);nr.addEventListener("scroll",nf,{passive:true});addEventListener("resize",nf);nf();
+// Highlight the nav link for the section being read
+const nl=[...nr.querySelectorAll("a")],ns=nl.map(a=>$(a.hash.slice(1)));let nc=null;
+const spy=()=>{
+  const line=nv.offsetHeight+innerHeight*.25,end=scrollY>0&&scrollY+innerHeight>=document.documentElement.scrollHeight-2;
+  const i=end?ns.length-1:ns.findLastIndex(s=>s.getBoundingClientRect().top<=line);
+  const a=nl[i]||null;if(a===nc)return;
+  if(nc)nc.removeAttribute("aria-current");
+  if(a)a.setAttribute("aria-current","true");
+  nc=a;
+  // On narrow screens the bar scrolls sideways, so keep the current link in view
+  if(nr.scrollWidth>nr.clientWidth)nr.scrollTo({left:a?a.offsetLeft-(nr.clientWidth-a.offsetWidth)/2:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});
+};
+addEventListener("scroll",spy,{passive:true});addEventListener("resize",spy);addEventListener("load",spy);
 const diff=[["Real-World Performance","We measure success by one thing, whether programs work in the real world."],["System-Level Understanding","We see the big picture, connecting policy, systems, data, and operations."],["Deep Institutional Expertise","Decades of embedded experience inside the most complex programs."],["Trusted as Part of the Team","We operate on the inside, supporting critical decisions and long-term success."],["Selective, High-Impact Focus","We choose work intentionally, prioritizing human outcomes."]];
 $("diff").innerHTML=diff.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join("");
 
